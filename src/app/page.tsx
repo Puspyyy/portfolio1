@@ -160,7 +160,10 @@ export default function Home() {
           <div className="hero-content">
             <div className="hero-copy">
               <p className="eyebrow">COMPUTER SCIENCE · DATA · SOFTWARE</p>
-              <h1 id="hero-title">Exploring the intersection of software, data and intelligence.</h1>
+              <h1 id="hero-title">
+                Exploring the intersection of software, data and{" "}
+                <span className="hero-highlight">intelligence.</span>
+              </h1>
               <p className="hero-intro">{profile.introduction}</p>
               <div className="hero-actions">
                 <a className="button button-dark" href="#projects">Explore selected work <Arrow /></a>
